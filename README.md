@@ -60,7 +60,7 @@ LEVEL
 ## `ls /socials`
 
 ```
-drwxr-xr-x  linkedin    →  [ [your LinkedIn URL](https://id.linkedin.com/in/irhan-rizqi-pratama-9023b52b0) ]
+drwxr-xr-x  linkedin    →  [ https://id.linkedin.com/in/irhan-rizqi-pratama-9023b52b0 ]
 
 ```
 
