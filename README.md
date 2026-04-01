@@ -1,49 +1,74 @@
-<!-- Header Banner -->
+<!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a2e&height=200&section=header&text=6ARCH99&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=still%20loading...&descAlignY=60&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1410&height=180&section=header&text=Irhan%20Rizqi%20Pratama&fontSize=42&fontColor=D4A843&fontAlignY=40&desc=Design%20Engineer%20%E2%80%94%20builds%20things%20that%20work%20beautifully&descAlignY=62&descSize=14&fontColor2=ffffff" />
 </div>
 
----
-
-```
-> initializing user profile...
-> scanning identity...
-> ERROR: subject is not fully defined yet.
-> continuing anyway.
-```
-
----
-
-## `whoami`
-
+<br/>
 ```bash
 $ whoami
-  Name     : Irhan Rizqi Pratama
-  Alias    : 6ARCH99
-  Status   : [ student ] — somewhere between knowing nothing and knowing too much
-  Location : somewhere with bad wifi and good thoughts
-  Timezone : GMT+7 / mentally somewhere else
+───────────────────────────────────────────────────────
+  Name      :  Irhan Rizqi Pratama
+  Alias     :  Han
+  Role      :  Design Engineer — designer who builds,
+               developer who designs. no handoff.
+  Location  :  Batam, Indonesia — GMT+7
+  Status    :  VCD student · learning fullstack · building anyway
+  Mode      :  lazy until something matters enough to unlock focus
+───────────────────────────────────────────────────────
 ```
 
-> *"I don't have a five-year plan. I have a curiosity and a laptop."*
+<br/>
+
+> *"I build things that work beautifully.*
+> *Design and engineering aren't two disciplines —*
+> *they're one thing done at full commitment."*
+
+---
+
+## `cat philosophy.txt`
+```
+function-forward over aesthetics-first.
+aesthetics and function are the same thing done right.
+
+AI is a collaborator, not a replacement.
+the goal isn't to fight it — it's to stay ahead of it
+while using it to go further than i could without it.
+
+ship ugly things early.
+taste pulls the skill upward, not the other way around.
+
+long game: build creative tools that democratize art-making.
+the market has a monopoly problem.
+i intend to address it.
+```
 
 ---
 
 ## `cat skills.txt`
-
 ```
-LANGUAGES & TOOLS
-─────────────────────────────────────────────
-  [ HTML,CSS,JavaScript ]
-  [ VScode   ]
+CURRENT
+───────────────────────────────────────────────────────
+  HTML & CSS          ██████░░░░░░   calibrating
+  JavaScript          ████░░░░░░░░   calibrating
+  UI/UX Design        ██████░░░░░░   calibrating (VCD major)
+  AI Tool Fluency     ████████░░░░   this one's been going
+                                     since before ChatGPT
 
-CURRENTLY LEARNING
-─────────────────────────────────────────────
-  [ Currentyly Learning Fullstack Web Development & UI/UX Design ]
+BUILDING
+───────────────────────────────────────────────────────
+  React               ░░░░░░░░░░░░   queued
+  Design Systems      ░░░░░░░░░░░░   queued
+  Motion & Interaction░░░░░░░░░░░░   queued
+  Full Stack (Node)   ░░░░░░░░░░░░   queued
 
-LEVEL
-─────────────────────────────────────────────
-  ██████░░░░░░░░░░░░░░  still calibrating
+LONG GAME
+───────────────────────────────────────────────────────
+  Creative Coding     ░░░░░░░░░░░░   p5.js, someday
+  AI Integration      ░░░░░░░░░░░░   building toward it
+  Creative Tools      ░░░░░░░░░░░░   the adobe problem
+───────────────────────────────────────────────────────
+  note: planned skills shown honestly.
+        a roadmap beats a fake progress bar.
 ```
 
 ---
@@ -51,36 +76,46 @@ LEVEL
 ## `./github_stats.sh`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=6ARCH99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=ffffff&icon_color=7f5af0&text_color=a7a9be" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=6ARCH99&theme=tokyonight&hide_border=true&background=0d0d0d&stroke=7f5af0&ring=ffffff&fire=7f5af0&currStreakLabel=ffffff" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=6ARCH99&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=D4A843&icon_color=D4A843&text_color=a09890&ring_color=D4A843" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=6ARCH99&hide_border=true&background=0a0a0a&stroke=1e1e1e&ring=D4A843&fire=D4A843&currStreakLabel=D4A843&sideLabels=a09890&dates=a09890&currStreakNum=ffffff&sideNums=ffffff" width="48%" />
 </div>
 
 ---
 
-## `ls /socials`
-
-```
-drwxr-xr-x  linkedin    →  [ https://id.linkedin.com/in/irhan-rizqi-pratama-9023b52b0 ]
-
-```
-
----
-
-## `cat /etc/fun_facts`
-
+## `cat /etc/honest_facts`
 ```diff
-+ I think in loops and dream in edge cases.
-+ My best ideas arrive 2 minutes before I fall asleep.
-+ I read documentation like it's a mystery novel.
-- I don't always know what I'm doing.
-- But neither does anyone else.
-+ That's the whole point.
++ been around computers since age 4.
++ wanted to be a coder since elementary school.
++ perspective on design shifted from aesthetics-first
+  to function-forward through experience, not a course.
++ my best ideas arrive right before i fall asleep.
++ flow state is real. discipline is the ongoing project.
+
+- went through a 2-year creative slump.
+- came back with clearer values than i left with.
+- still figuring out the discipline part.
+
++ i work better alone.
++ the work is loud so i don't have to be.
 ```
 
 ---
 
-<!-- Footer Banner -->
+## `ls /contact`
+```
+drwxr-xr-x  linkedin  →  linkedin.com/in/irhan-rizqi-pratama-9023b52b0
+drwxr-xr-x  email     →  [ ]
+drwxr-xr-x  portfolio →  [ ]
+```
+
+> *looking for: projects with good taste.*
+> *not looking for: lorem ipsum work.*
+
+---
+
+<!-- Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:000000&height=120&section=footer" />
-  <sub><i>you scrolled all the way here. noted.</i></sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1410,100:0a0a0a&height=100&section=footer" />
+  <br/>
+  <sub><i>you read all of this. respect.</i></sub>
 </div>
